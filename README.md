@@ -1,6 +1,6 @@
 # JavaScript Projects
 
-This repository contains JavaScript projects completed as part of the freeCodeCamp JavaScript curriculum.
+This repository contains JavaScript projects completed as part of the freeCodeCamp JavaScript Algorithms and Data Structures curriculum.
 
 ## Projects
 
@@ -11,6 +11,10 @@ This repository contains JavaScript projects completed as part of the freeCodeCa
 
 ## Technologies Used
 
+- JavaScript
 - HTML
 - CSS
-- JavaScript
+
+## About
+
+These projects demonstrate JavaScript fundamentals including functions, conditionals, loops, objects, arrays, regular expressions, and algorithmic problem-solving.
